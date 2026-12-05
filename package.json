@@ -25,7 +25,7 @@
   },
   "overrides": {
     "cacache": {
-      "tar": "7.5.22"
+      "tar": "8.0.0"
     }
   }
 }
